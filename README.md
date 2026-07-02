@@ -180,7 +180,7 @@ jupyter notebook
 - ✅ Deriving actionable insights from raw data
 - ✅ End-to-end project documentation
 
---
+---
 
 ## 👨‍💻 Author
 
